@@ -1,3 +1,5 @@
+![Mirza Hammad Baig — Full-Stack Data & AI Architect](assets/banner.png)
+
 # Mirza Hammad Baig
 
 **Full-Stack Data & AI Architect** — designing production-ready systems across **Agentic AI**, **MLOps**, **Deep Learning**, and **Executive Business Intelligence**.
